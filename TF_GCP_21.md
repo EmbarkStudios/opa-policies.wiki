@@ -8,4 +8,4 @@
 
 Ensures that a GKE node pool has `auto_repair` enabled. 
 
-https://registry.terraform.io/providers/hashicorp/google/latest/docs/resources/container_node_pool#auto_repair
+* https://registry.terraform.io/providers/hashicorp/google/latest/docs/resources/container_node_pool#auto_repair
