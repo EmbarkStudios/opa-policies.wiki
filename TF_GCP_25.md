@@ -2,7 +2,7 @@
 
 ## Asset
 
-`google_container_cluster`
+`google_container_node_pool`
 
 ## Description
 
