@@ -22,3 +22,17 @@ google_storage_bucket: {
   },
 },
 ```
+
+## Example of exception
+
+```
+google_storage_bucket: {
+  example_bucket: {
+    '//': 'TF_GCP_01', // This will make an exception to uniform_bucket_level_access being false
+    name: 'example_bucket',
+    location: 'europe-north1',
+    uniform_bucket_level_access: false,
+    force_destroy: false,
+  },
+},
+```
